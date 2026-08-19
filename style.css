@@ -1,5 +1,7 @@
 html, body {
-  min-height: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
 }
 
 body {
@@ -8,29 +10,77 @@ body {
   background-position: center center;
   background-size: cover;
 
-/* Google Fonts */
+  /* Google Fonts */
   font-family: "Abril Fatface", serif;
   font-weight: 400;
   font-style: normal;
 }
 
-img {
+.container {
+  display: flex;
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;     
+  min-height: 100vh;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+/* retangulo branco para titulo*/
+header {
+  background-color: rgba(255, 255, 255, 0.92);
+  display: inline-block;
+  padding: 8px 24px;
+  margin: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+  margin: 0;
+  color: #1a365d;
+}
+
+#minha-foto {
   border: 2px solid #2c73cbd3;
-  border-radius: 50%; /*deixa em circulo*/
+  border-radius: 50%; /* deixa em círculo */
   padding: 20px;
   margin: 20px;
   font-family: sans-serif;
-  object-fit: cover; /*deixa proporcional*/
+  object-fit: cover; /* deixa proporcional */
   width: 270px;
   height: 270px;
+  display: block;
 }
 
-#abelha {
-   position: absolute;
-   width: 50%;
-   right: 30px;
-   bottom: 10px; 
-   cursor: pointer;
+/* retangulo branco */
+.bio {
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #2d3748;
+  max-width: 750px;
+  margin: 20px;
+  padding: 16px 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  line-height: 1.6;
+}
+
+#abelhinha {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+  outline: none;
+  border-radius: 50%;
+  
+  transition: top 0.5s ease-out, left 0.5s ease-out, transform 0.2s ease; /*transicao para voo*/
 }
 
 
+/* sombra brilhosa amarela */
+#abelhinha.brilhando {
+  filter:drop-shadow(0 0 25px #ffea00) ;
+}
